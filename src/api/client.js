@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL || "https://anything-entomb-subtitle.ngrok-free.dev";
+const API_URL = import.meta.env.VITE_API_URL || "https://lawn-henderson-interventions-mailman.trycloudflare.com/";
 
 async function request(path, options = {}) {
   const res = await fetch(`${API_URL}${path}`, {
