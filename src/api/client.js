@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL || "  https://majority-defence-logs-ethernet.trycloudflare.com";
+const API_URL = import.meta.env.VITE_API_URL || " https://fresh-zus-cheap-hosts.trycloudflare.com";
 
 async function request(path, options = {}) {
   const res = await fetch(`${API_URL}${path}`, {
